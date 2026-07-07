@@ -170,17 +170,26 @@ export default function Home() {
             <Link
               key={project.id}
               href="/projects"
-              className="group border border-foreground/10 p-6 transition-all duration-300 hover:accent-border"
+              className="group border border-foreground/10 transition-all duration-300 hover:accent-border overflow-hidden"
             >
-              <span className="text-xs font-mono opacity-40">
-                {String(index + 1).padStart(2, '0')}
-              </span>
-              <h3 className="mt-4 font-serif text-3xl tracking-tight transition-colors duration-300 group-hover:accent-text">
-                {project.title}
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed opacity-60">
-                {project.description}
-              </p>
+              <div className="relative overflow-hidden border-b border-foreground/10">
+                <img
+                  src={project.image}
+                  alt={`${project.title} — interface preview`}
+                  className="w-full opacity-70 transition-all duration-500 group-hover:opacity-100 group-hover:scale-[1.02]"
+                />
+              </div>
+              <div className="p-6">
+                <span className="text-xs font-mono opacity-40">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <h3 className="mt-4 font-serif text-3xl tracking-tight transition-colors duration-300 group-hover:accent-text">
+                  {project.title}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed opacity-60">
+                  {project.description}
+                </p>
+              </div>
             </Link>
           ))}
         </div>

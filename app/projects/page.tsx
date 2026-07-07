@@ -31,8 +31,16 @@ export default function Projects() {
           {projects.map((project, index) => (
             <div
               key={project.id}
-              className="border border-foreground/10 p-6 hover:accent-border transition-all duration-300 group"
+              className="border border-foreground/10 hover:accent-border transition-all duration-300 group overflow-hidden"
             >
+              <div className="relative overflow-hidden border-b border-foreground/10">
+                <img
+                  src={project.image}
+                  alt={`${project.title} — interface preview`}
+                  className="w-full opacity-70 transition-all duration-500 group-hover:opacity-100 group-hover:scale-[1.02]"
+                />
+              </div>
+              <div className="p-6">
               <div className="flex items-center gap-3 mb-4">
                 <span className="text-xs font-mono opacity-40 group-hover:accent-text group-hover:opacity-100 transition-all duration-300">
                   {String(index + 1).padStart(2, '0')}
@@ -54,6 +62,7 @@ export default function Projects() {
                     {tech}
                   </span>
                 ))}
+              </div>
               </div>
             </div>
           ))}
