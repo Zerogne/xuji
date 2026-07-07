@@ -1,5 +1,6 @@
 export const profile = {
   name: 'Xuji',
+  realName: 'Bayarbayasgalan.U',
   role: 'Full-Stack Developer',
   location: 'Mongolia',
   timezone: 'GMT+8',

@@ -59,9 +59,8 @@ export default function Contact() {
             {profile.status.toUpperCase()} — {profile.location.toUpperCase()} (
             {profile.timezone})
           </div>
-          <h1 className="text-6xl md:text-7xl font-rouge tracking-wide font-semibold">
+          <h1 className="font-serif text-6xl md:text-8xl tracking-tight">
             Contact
-            <span className="accent-text animate-blink">_</span>
           </h1>
           <p className="mt-6 max-w-xl text-base font-light leading-relaxed opacity-70">
             Have a project, a collab, or just a question? Pick a channel —
@@ -87,8 +86,8 @@ export default function Contact() {
                 }}
               />
               <div className="relative text-center space-y-4">
-                <div className="text-4xl md:text-5xl font-rouge tracking-wide font-medium opacity-90 group-hover:opacity-100 transition-opacity">
-                  Let&apos;s Build Together
+                <div className="font-serif text-4xl md:text-5xl tracking-tight opacity-90 group-hover:opacity-100 transition-opacity">
+                  Let&apos;s Build <span className="italic">Together</span>
                 </div>
                 <div className="flex items-center justify-center gap-2 mt-6">
                   <div className="w-2 h-2 accent-bg rounded-full animate-pulse" />

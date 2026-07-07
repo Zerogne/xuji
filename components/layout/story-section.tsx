@@ -27,10 +27,10 @@ export function StorySection({
         </span>
         <div className={`flex-1 h-px ${lineBg}`} />
       </div>
-      <h2 className="font-rouge text-4xl mb-6 tracking-wide font-medium group-hover:opacity-100 transition-opacity duration-300">
+      <h2 className="font-serif text-5xl md:text-6xl mb-6 tracking-tight group-hover:opacity-100 transition-opacity duration-300">
         {title}
       </h2>
-      <div className="text-sm leading-relaxed opacity-90 text-balance group-hover:opacity-100 transition-opacity duration-300">
+      <div className="text-base leading-relaxed opacity-80 text-balance group-hover:opacity-100 transition-opacity duration-300">
         {children}
       </div>
     </section>

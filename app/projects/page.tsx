@@ -12,13 +12,12 @@ export default function Projects() {
       <section className="relative w-full overflow-hidden pt-44 pb-20">
         <div className="dot-grid dot-grid-fade absolute inset-0" aria-hidden />
         <div className="relative mx-auto max-w-4xl px-6">
-          <div className="mb-6 flex items-center gap-3 text-xs font-mono tracking-widest opacity-60">
-            <span className="accent-text">✦</span>
+          <div className="mb-6 flex items-center gap-3 text-xs font-mono tracking-[0.25em] opacity-60">
+            <span className="accent-text">·</span>
             {String(projects.length).padStart(2, '0')} PROJECTS SHIPPED
           </div>
-          <h1 className="text-6xl md:text-7xl font-rouge tracking-wide font-semibold">
+          <h1 className="font-serif text-6xl md:text-8xl tracking-tight">
             Projects
-            <span className="accent-text animate-blink">_</span>
           </h1>
           <p className="mt-6 max-w-xl text-base font-light leading-relaxed opacity-70">
             Client work and personal builds — education platforms, e-commerce,
@@ -40,7 +39,7 @@ export default function Projects() {
                 </span>
                 <div className="flex-1 h-px bg-foreground/10" />
               </div>
-              <h3 className="font-rouge text-2xl mb-3 tracking-wide font-medium group-hover:accent-text transition-colors duration-300">
+              <h3 className="font-serif text-3xl mb-3 tracking-tight group-hover:accent-text transition-colors duration-300">
                 {project.title}
               </h3>
               <p className="text-sm leading-relaxed opacity-70 mb-4">
