@@ -4,7 +4,10 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* High contrast black and white theme */
+  /* High contrast black and white theme, one signature accent:
+     "tengri" — the eternal blue sky of Mongolia */
+  --sky: oklch(0.72 0.14 242);
+  --sky-dim: oklch(0.72 0.14 242 / 0.35);
   --background: oklch(0.05 0 0);
   --foreground: oklch(0.98 0 0);
   --card: oklch(0.08 0 0);
@@ -234,23 +237,104 @@
   
   /* Accent color utility classes */
   .accent-border {
-    border-color: oklch(0.60 0.18 25);
+    border-color: var(--sky);
   }
-  
+
   .accent-text {
-    color: oklch(0.60 0.18 25);
+    color: var(--sky);
   }
-  
+
   .accent-bg {
-    background-color: oklch(0.60 0.18 25);
+    background-color: var(--sky);
   }
-  
+
   /* Hover states for accent color */
   .hover\:accent-text:hover {
-    color: oklch(0.60 0.18 25) !important;
+    color: var(--sky) !important;
   }
-  
+
   .hover\:accent-border:hover {
-    border-color: oklch(0.60 0.18 25) !important;
+    border-color: var(--sky) !important;
+  }
+
+  /* Dot-matrix grid texture — echoes the Doto display face */
+  .dot-grid {
+    background-image: radial-gradient(
+      oklch(0.98 0 0 / 0.055) 1px,
+      transparent 1px
+    );
+    background-size: 22px 22px;
+  }
+
+  .dot-grid-fade {
+    -webkit-mask-image: radial-gradient(
+      ellipse 70% 60% at 50% 45%,
+      black 30%,
+      transparent 75%
+    );
+    mask-image: radial-gradient(
+      ellipse 70% 60% at 50% 45%,
+      black 30%,
+      transparent 75%
+    );
+  }
+
+  /* Blinking terminal cursor */
+  @keyframes blink {
+    0%, 49% {
+      opacity: 1;
+    }
+    50%, 100% {
+      opacity: 0;
+    }
+  }
+
+  .animate-blink {
+    animation: blink 1.1s step-end infinite;
+  }
+
+  /* LED ticker marquee — content is rendered twice, track slides one copy */
+  @keyframes ticker {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  .ticker-track {
+    display: flex;
+    width: max-content;
+    animation: ticker 30s linear infinite;
+  }
+
+  .ticker-mask {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 12%,
+      black 88%,
+      transparent
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 12%,
+      black 88%,
+      transparent
+    );
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ticker-track {
+      animation: none;
+    }
+
+    .animate-crack {
+      animation: none;
+      opacity: 1;
+      clip-path: none;
+    }
   }
 }

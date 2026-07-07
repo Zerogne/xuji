@@ -16,10 +16,12 @@ export function PageFooter({
     <footer className={containerClassName}>
       <div className={className}>
         <p className="hover:opacity-100 transition-opacity duration-200">
-          Portfolio of Xuji — built with code and vision.
+          Xuji — built under the eternal blue sky.
         </p>
         <div className="flex items-center gap-6 text-xs">
-          <span className="font-mono opacity-70">2024</span>
+          <span className="font-mono opacity-70">Mongolia</span>
+          <div className="h-3 w-px bg-foreground/40" aria-hidden />
+          <span className="font-mono opacity-70">2026</span>
           <div className="h-3 w-px bg-foreground/40" aria-hidden />
           <span className="font-mono opacity-70">Next.js</span>
         </div>

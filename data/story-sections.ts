@@ -9,32 +9,32 @@ export const storySections: StorySectionItem[] = [
   {
     number: '01',
     title: 'Who I Am',
-    body: 'Student-developer at XP Digital. I build things that work, look clean, and feel alive. Code, design, creativity — learned through curiosity, not textbooks.',
+    body: 'Xuji. High school student in Mongolia, full-stack developer at XP Digital. Most people my age are studying for exams — I do that too, then ship client work at night.',
     highlight: true,
   },
   {
     number: '02',
-    title: 'How I Started',
-    body: "Small builds. Random experiments. 2AM debugging sessions. One project at a time, I built myself into this.",
+    title: 'The Freelance Year',
+    body: 'One year of freelancing. Real clients, real deadlines, real invoices — $3K+ earned before graduating high school. Every project taught me something a classroom never could.',
   },
   {
     number: '03',
-    title: "What I Do Now",
-    body: 'Full-stack development with design. AI-powered workflows, automation, modern aesthetics. Building faster, smoother, smarter.',
+    title: 'The Olympiad',
+    body: 'Twice a national finalist at the International Olympiad in AI. Placed 12th in the final stage of Mongolian team selection. Competition taught me to think under pressure — clients get the benefit.',
   },
   {
     number: '04',
-    title: 'My Vision',
-    body: 'Master everything I touch. Build projects that outlive me. Open-source. Tools people use. XP Digital global-ready. Not "good enough" — undeniable.',
+    title: 'What I Build',
+    body: 'Full-stack, end to end. Next.js and Tailwind on the front, Node and Express behind it, MongoDB and Supabase for data, Cloudinary for media. Fast, clean, production-ready.',
   },
   {
     number: '05',
     title: "Where I'm Going",
-    body: 'QUT Mechanical Engineering. Building dev career in parallel. Software, AI, open-source. Becoming a builder who leaves footprints. Still writing the story.',
+    body: 'QUT Mechanical Engineering next, dev career in parallel. Software, AI, open-source. Becoming a builder who leaves footprints. Still writing the story.',
   },
   {
     number: '06',
     title: 'Closing Line',
-    body: 'A learner. A builder. A creator. Still beginning, pushing forward.',
+    body: 'A student. A competitor. A builder. Still beginning, pushing forward.',
   },
 ]
